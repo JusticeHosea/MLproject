@@ -13,7 +13,7 @@ from src.components.data_transformation import DataTransformationConfig
 
 from src.components.model_trainer import ModelTrainerConfig
 from src.components.model_trainer import ModelTrainer
-
+                                 
 @dataclass 
 class DataIngestionConfig:
     train_data_path: str=os.path.join('artifact','train.csv')
@@ -22,7 +22,7 @@ class DataIngestionConfig:
 
 class DataIngestion:
     def __init__(self):
-        self.ingestion_config=DataIngestionConfig
+        self.ingestion_config=DataIngestionConfig()
 
 ## To Read Data from Database
     def initiate_data_ingestion(self):
